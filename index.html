@@ -1,33 +1,99 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="assets/css/style.css">
-    <title>Document</title>
+    <title>Cinema Web site</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" 
+      crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="/assets/css/style.css" >
 </head>
 <body>
+  
+    <header class="header">
+        <div id="button_groups1">
+       <button id="ilk_sehife">Əsas səhifə</button>
+       <button id="next_page">Filmlər</button>
+       <button>Tezliklə</button>
+       <button>Ən çox baxılan</button>
+       </div>
+    </header>
 
-<div class="card">
-<div class="card_header">
-<p>Click the button</p>
-<a href="#" >
-<button> Click Me!</button>
-</a>
-</div>
-
-
-<div class="card_body">
-
-<p>This is a paraqraph text</p>
-<span>This is a bold text</span>
-</div>
-</div>
     
-   <script src="/assets/js/script.js"></script>
-</body>
 
+      <div id="ana_sehife"> 
+<div class="container">
+
+    <div id="slider_photo"  style="width: 1400px;height: 800px;border: 1px solid black; border-radius: 30px;">
+        <img id="photo" >
+    </div>
+
+    <div id="button_groups">
+        <button id="prive_button" data-nav="prev" style="width: 60px;height: 60px; border: 1px solid white; border-radius: 40px;">
+           
+              <i class="fa-solid fa-arrow-left" style="font-size: 40px;" ></i>
+        </button>
+
+         <button id="next_button"  data-nav="next" style="width: 60px;height: 60px; border: 1px solid white; border-radius: 40px;">
+      <i class="fa-solid fa-arrow-right" style="font-size: 40px;"></i>
+         </button>
+
+    </div>
+
+</div>
+</div> 
+
+
+
+
+<div id="filmler">
+
+<div id="container2">
+
+    <h1>Filmlər</h1>
+
+    <div class="filmler_row">
+        <div class="card">
+            <img src="https://metaflix.az/_next/image/?url=https%3A%2F%2Fmedia.metaflix.az%2F1c5b10a4-be0c-4c09-a72a-b82bed88280c-istintaq%20yeni%20poster%201.min.jpeg&w=3840&q=75" alt="" class="card_iamges">
+        </div>
+          <div class="card">
+            <img src="https://metaflix.az/_next/image/?url=https%3A%2F%2Fmedia.metaflix.az%2F7ee48c2a-9577-488c-bde2-91401b34c72f-femenist.min.jpeg&w=3840&q=75" alt="" class="card_iamges">
+        </div>
+       <div class="card">
+            <img src="https://metaflix.az/_next/image/?url=https%3A%2F%2Fmedia.metaflix.az%2Fd22cdf49-5970-4f06-b28e-5bb27c889ad9-ikincinovbe.min.jpeg&w=3840&q=75" alt="" class="card_iamges">
+        </div>
+          <div class="card">
+            <img src="https://metaflix.az/_next/image/?url=https%3A%2F%2Fmedia.metaflix.az%2Fa4856277-ac4e-4858-9a0f-46521d11eb73-bkafexperi1.min.jpeg&w=3840&q=75" alt="" class="card_iamges">
+        </div>
+            <div class="card">
+            <img src="https://metaflix.az/_next/image/?url=https%3A%2F%2Fmedia.metaflix.az%2Fbc2cfc04-78ec-4fc9-aa6c-1382b366550a-bizimkafe.min.jpeg&w=3840&q=75" alt="" class="card_iamges">
+        </div>
+    </div>
+
+     <div class="filmler_row">
+         <div class="card">
+            <img src="https://metaflix.az/_next/image/?url=https%3A%2F%2Fmedia.metaflix.az%2Fb310dac8-9472-48c8-ac75-e36758b71b8e-ataminkafesi1.min.jpeg&w=3840&q=75" alt="" class="card_images">
+         </div>
+          <div class="card">
+            <img src="https://metaflix.az/_next/image/?url=https%3A%2F%2Fmedia.metaflix.az%2F6aa8c4b5-64f9-4a49-a137-31aa37c7f42c-art1.min.jpeg&w=3840&q=75" alt="" class="card_images">
+         </div>
+         <div class="card">
+            <img src="https://metaflix.az/_next/image/?url=https%3A%2F%2Fmedia.metaflix.az%2F24e589d3-d9b1-40af-abc1-b921e3fae402-cuxart18.min.jpeg&w=3840&q=75" alt="" class="card_images">
+         </div>
+         <div class="card">
+            <img src="https://metaflix.az/_next/image/?url=https%3A%2F%2Fmedia.metaflix.az%2Fujpilpdxjfnyabdoyzag.min.jpeg&w=3840&q=75" alt="" class="card_images">
+         </div>
+          <div class="card">
+            <img src="https://metaflix.az/_next/image/?url=https%3A%2F%2Fmedia.metaflix.az%2F8af16647-ccd3-46d2-866b-4245148666d5-esgeranasi01.min.jpeg&w=3840&q=75" alt="" class="card_images">
+         </div>
+    </div>
+
+</div>
+
+</div>
+
+
+<script src="/assets/js/script.js"></script>
+</body>
 </html>
